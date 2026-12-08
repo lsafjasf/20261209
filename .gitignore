@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+.dirpatrol/
+.coverage
+*.egg-info/
+build/
+dist/
+

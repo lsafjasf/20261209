@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dirpatrol"
+version = "1.0.0"
+description = "Exact, deferrable inspection for very large directories"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+dirpatrol = "dirpatrol.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dirpatrol*"]
