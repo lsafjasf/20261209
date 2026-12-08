@@ -1,3 +1,22 @@
 # 20261209
 
-Repository initialized for 20261209.
+## 实例下线请求与任务交接
+
+解决滚动下线时「请求丢失」与「长任务在新旧实例重复执行」的问题，
+保证丢请求 = 0、重复任务 = 0、完整下线 ≤ 45 秒。
+
+核心机制：
+
+- 有界三阶段下线状态机（摘流量 → 排在途请求 → 交接任务），硬截止 45s
+- 共享任务库 + 原子租约领取 + 心跳 + 围栏令牌，杜绝双执行者
+- `(task_id, step)` 幂等副作用账本与检查点恢复，重放不产生重复
+- 迟到请求返回 `503 Retry-After: 0` 由负载均衡透明重试
+- 硬杀兜底：租约 TTL 到期自动回收；退出前批量释放残留租约
+
+```bash
+python3 -m unittest discover -s tests -v   # 19 个测试，覆盖并发/硬杀/预算
+python3 -m sim.run_simulation              # 端到端模拟并断言零丢失零重复
+python3 -m graceful --fast                 # 单实例 demo，SIGTERM 触发下线
+```
+
+详细设计见 `docs/design.md`。
