@@ -1,0 +1,9 @@
+build/
+*.o
+*.obj
+*.dSYM/
+core
+core.*
+__pycache__/
+*.pyc
+
