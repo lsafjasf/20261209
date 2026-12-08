@@ -1,0 +1,7 @@
+{"id": 1, "name": "alice", "deleted_at": null, "email": "alice@example.com", "age": 31, "active": true, "score": 9.5, "tags": ["admin", "ops"], "x-acme-extension": {"tenant": "acme", "quota": 1000, "features": {"beta": true, "regions": ["cn", "sg"]}}}
+{"id": 2, "name": "bob", "deleted_at": "", "email": "bob@example.com", "age": 0, "active": false, "score": 0, "tags": [], "x-acme-extension": {"tenant": "acme", "quota": null, "features": {"beta": false, "regions": []}}, "legacy_vendor_field": "unknown extension kept verbatim"}
+{"id": 3, "name": "carol", "deleted_at": null, "email": "carol@example.com", "age": 42, "active": true, "score": 1e-3, "tags": ["audit"], "big_id": 123456789012345678901234567890, "x-other-vendor": {"opaque": [1, 2.0, null, true, {"k": "v"}]}}
+null
+42
+"plain scalar record"
+true
