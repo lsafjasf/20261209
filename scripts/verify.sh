@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+go vet ./...
+go test ./...
+go test -race ./...
+go run ./cmd/fragbench -count 100000 -slo 50ms
