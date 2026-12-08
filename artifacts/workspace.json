@@ -1,0 +1,17 @@
+{
+  "root": "/home/hj/userfeedback/uid4-0005",
+  "B": "/home/hj/userfeedback/uid4-0005",
+  "sha": "ef53be9e04a2d704a067fed3b02f26ee03e3b63e",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "lsafjasf",
+    "repo": "20261209",
+    "sha": "ef53be9e04a2d704a067fed3b02f26ee03e3b63e"
+  },
+  "fork": {
+    "owner": "lsafjasf",
+    "repo": "20261209",
+    "cloneUrl": "https://github.com/lsafjasf/20261209.git"
+  },
+  "at": "2026-12-08T18:16:16.035Z"
+}

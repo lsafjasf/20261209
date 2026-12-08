@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sst
+*.sst.tmp
+wal-*.log
+manifest.json
+manifest.json.tmp
+data/

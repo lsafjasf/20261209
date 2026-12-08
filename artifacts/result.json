@@ -1,0 +1,18 @@
+{
+  "uid": "4-0005",
+  "harness": "Codex CLI",
+  "snapshotUrl": "https://github.com/lsafjasf/20261209/commit/ef53be9e04a2d704a067fed3b02f26ee03e3b63e",
+  "harnessVersion": "codex-cli 0.167.2",
+  "operatingSystem": "Ubuntu 26.04.1 LTS",
+  "operatingSystemCell": [
+    "MacOS/Linux"
+  ],
+  "outputDirectory": "/home/hj/userfeedback/uid4-0005",
+  "wslDistro": "Ubuntu-26.04",
+  "B": {
+    "success": false,
+    "canceled": true,
+    "error": "任务已取消",
+    "side": "B"
+  }
+}
