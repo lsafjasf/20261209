@@ -1,0 +1,1 @@
+"""Atomic config switching package."""
