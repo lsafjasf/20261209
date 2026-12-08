@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.coverage
+.benchtmp-*/
+.smoke*/
+.smoke2*/
+.pytest_cache/
+build/
+dist/
+*.egg-info/

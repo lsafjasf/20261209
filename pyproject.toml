@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpatch"
+version = "1.0.0"
+description = "Crash-safe incremental patching for large files"
+requires-python = ">=3.10"
+
+[project.scripts]
+dpatch = "dpatch.cli:main"
+
+[tool.setuptools]
+packages = ["dpatch"]
