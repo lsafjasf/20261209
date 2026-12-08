@@ -16,6 +16,7 @@ from .store import (
     NotFoundError,
     ObjectStore,
     StoreStats,
+    TornReadError,
 )
 
 __all__ = [
@@ -23,4 +24,5 @@ __all__ = [
     "NotFoundError",
     "ObjectStore",
     "StoreStats",
+    "TornReadError",
 ]

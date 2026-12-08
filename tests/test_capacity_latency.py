@@ -11,6 +11,7 @@ from safestore import CapacityError, NotFoundError, ObjectStore
 from tests.payloads import make_payload, validate_payload
 
 READ_TAIL_BUDGET_S = 0.080
+READ_TAIL_BUDGET_P999_S = 0.050
 
 
 class CapacityBoundTest(unittest.TestCase):
@@ -149,6 +150,7 @@ class ReadTailLatencyTest(unittest.TestCase):
                 f"max={ordered[-1]*1e3:.3f}ms"
             )
             self.assertLessEqual(p99, READ_TAIL_BUDGET_S)
+            self.assertLessEqual(p999, READ_TAIL_BUDGET_P999_S)
             self.assertEqual(store.stats.mis_deletions, 0)
             store.close()
 
